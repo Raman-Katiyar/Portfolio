@@ -1,0 +1,29 @@
+Raman Katiyar
+Full Stack Developer
+
+Phone: +91 84000 74989
+Email: ramankatiyar23@gmail.com
+Location: Kanpur, Uttar Pradesh, India
+GitHub: https://github.com/Raman-Katiyar
+LinkedIn: https://www.linkedin.com/in/raman-katiyar/
+
+Career Objective
+Motivated Computer Science undergraduate seeking opportunities to apply strong problem-solving skills,
+data structures knowledge, and frontend/backend development practice to real-world products.
+
+Education
+B.Tech in Computer Science & Engineering
+2024 - 2028
+
+Selected Projects
+- Mule Money Fraud Detector
+- WanderLust Booking Platform
+- Premium Developer Portfolio
+
+Technical Skills
+- React
+- JavaScript
+- Tailwind CSS
+- Java
+- MongoDB
+- Git and GitHub
